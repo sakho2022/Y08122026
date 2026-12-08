@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ça traîne</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Ça traîne</h1>
+      <p class="sub">Les trucs que vous repoussez (10 max). Faites-en un.</p>
+    </header>
+
+    <form id="add-form" class="add-form">
+      <input
+        id="task-input"
+        type="text"
+        placeholder="Ex : envoyer le mail à Marc…"
+        maxlength="120"
+        autocomplete="off"
+        required
+      >
+      <button type="submit">Ajouter</button>
+    </form>
+
+    <ul id="task-list" class="task-list"></ul>
+
+    <p id="empty-state" class="empty-state">
+      Rien ne traîne. Soit vous êtes très efficace, soit vous n'osez pas regarder.
+    </p>
+
+    <footer>
+      <span id="stats"></span>
+      <button id="reset" class="reset" title="Tout effacer">reset</button>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
